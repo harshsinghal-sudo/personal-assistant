@@ -1,0 +1,11 @@
+# Only what the image needs, and never a key or anyone's data.
+*
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.*
+!src
+!prompts
+!skills
+**/.env*
+**/.DS_Store

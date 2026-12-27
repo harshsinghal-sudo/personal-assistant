@@ -1,0 +1,9 @@
+{
+  "slack": {
+    "clientId": ""
+  },
+  "google": {
+    "clientId": "",
+    "clientSecret": ""
+  }
+}
